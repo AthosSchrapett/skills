@@ -1,0 +1,34 @@
+# Acordo de trabalho
+
+## Fontes de verdade
+
+| Informação | Fonte |
+|---|---|
+| Orientação ao agente | AGENTS.md da raiz e instruções locais aplicáveis |
+| Propósito e comportamento | Documentação permanente vinculada no [MAP](MAP.md) |
+| Escolhas e justificativas | [Decisões](Decisions/Index.md) |
+| Trabalho pendente, prioridade e estado | Tracker abaixo |
+| Retomada da execução | [Contexto](AI/Context.md) e handoff por trabalho quando necessário |
+| Resultados anteriores | Registro de execução com evidências |
+
+## Tarefas e integração
+
+@@TRACKER@@
+
+Vincule issue -> feature -> plano, quando houver -> implementação/PR -> evidência. Evite copiar o backlog inteiro para Markdown. Registre disponibilidade real do conector e convenções; recursos externos só são criados quando essa ação integra o pedido.
+
+## Ciclo de trabalho
+
+Entender tarefa e bloqueios -> consultar contexto necessário -> planejar conforme complexidade -> implementar -> validar -> atualizar conhecimento -> revisar e entregar. Gates de revisão e publicação são definidos pelas regras reais do projeto.
+
+## Conclusão
+
+Defina critérios por entrega. Documentação exige coerência e referências; código exige verificações relevantes existentes; mudanças operacionais exigem evidência no ambiente aplicável. PR aberto e entrega validada são resultados distintos. Registre limitações sem simular sucesso.
+
+## Atualização documental e decisões
+
+Atualize a fonte afetada quando realidade do código, comportamento, contrato ou operação mudar. Escolha arquitetural, de produto ou operação com consequências relevantes deve registrar contexto, alternativas e justificativa. [Decisão aceita](Decisions/Index.md) não significa implementação finalizada.
+
+## Preservação e segurança
+
+Preserve trabalho humano e histórico. Leia alterações existentes antes de editar. Não registre segredos em documentação/commits. Para ações destrutivas, escritas externas, dados reais e publicação, siga a autorização e os gates específicos do projeto.

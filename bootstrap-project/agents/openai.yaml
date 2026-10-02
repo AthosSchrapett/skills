@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Project Workspace"
+  short_description: "Prepara documentação e contexto de projetos com IA"
+  default_prompt: "Use $bootstrap-project para preparar este projeto com documentação, decisões e contexto persistente para agentes."
